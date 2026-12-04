@@ -17,7 +17,7 @@
 		"lint:css": "npm run lint:css --workspaces",
 		"lint:js": "npm run lint:js --workspaces",
 		"lint:php": "composer lint ./source/wp-content/themes/wporg-make-2024",
-		"setup:tools": "npm install && composer install && TEXTDOMAIN=wporg composer exec update-configs",
+		"setup:tools": "TEXTDOMAIN=wporg composer exec update-configs",
 		"setup:wp": "wp-env run cli bash env/setup.sh",
 		"start:theme": "npm run start -w wporg-make-2024",
 		"test:php": "wp-env run tests-cli --env-cwd=/var/www/html/ ./vendor/bin/phpunit",
