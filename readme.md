@@ -13,10 +13,10 @@ The codebase and development environment for the make.WordPress.org home theme.
 
 ### Setup
 
-1. Set up repo dependencies.
+1. Install repo dependencies and generate tool configs.
 
 	```bash
-	npm run setup:tools
+	npm install && composer install && npm run setup:tools
 	```
 
 1. Start the local environment.
